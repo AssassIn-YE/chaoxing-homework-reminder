@@ -1,0 +1,26 @@
+# 复制本文件为 config.yaml 后填写。不要把 config.yaml / cookies 提交到 Git。
+
+# 登录方式: cookie | password
+auth_mode: cookie
+
+# password 模式填写（手机号或学号）
+username: ""
+password: ""
+
+# cookie 模式：Netscape cookies.txt 或 JSON 数组文件路径
+cookies_path: cookies.txt
+
+# 无未交作业时是否仍弹通知
+notify_when_empty: false
+
+# 课程之间的请求间隔（毫秒），降低风控风险
+request_delay_ms: 800
+
+# 每次 Toast 最多展示几条（强制上限 2）
+notify_max_items: 2
+
+# 解锁触发冷却（分钟）：冷却期内重复解锁不重新拉接口
+unlock_cooldown_minutes: 15
+
+# 建议定时：每天 08:00（实际由 register_task.ps1 / 任务计划程序控制）
+schedule_hint: "08:00"

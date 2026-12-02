@@ -1,0 +1,10 @@
+# Netscape HTTP Cookie File
+# 如何导出：
+# 1. 浏览器登录 https://i.chaoxing.com
+# 2. 用扩展（如 "Get cookies.txt LOCALLY" / "Cookie-Editor"）导出 chaoxing.com 的 Cookie
+# 3. 保存为 cookies.txt，放到本目录，并在 config.yaml 里设置 cookies_path
+#
+# 下面是格式示例（值请换成你自己的，勿分享给他人）：
+# .chaoxing.com	TRUE	/	FALSE	0	_uid	12345678
+# .chaoxing.com	TRUE	/	FALSE	0	UF	xxxx
+# .chaoxing.com	TRUE	/	FALSE	0	vc3	xxxx

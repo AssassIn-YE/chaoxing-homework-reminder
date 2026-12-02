@@ -1,0 +1,14 @@
+config.yaml
+cookies.txt
+cookies.json
+.session_cache.json
+unlock_task.xml
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.log
+logs/
+.DS_Store
